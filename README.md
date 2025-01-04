@@ -5,8 +5,8 @@
 
 <div>
   <a href="https://github/cesarscifoni">
-    <img height="180cm" src="https://github-readme-stats.vercel.app/api?username=cesarscifoni&show_icons=true&theme=holi&include_all_commits=true&count_private=true"/>
-    <img height="180cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarscifoni&layout=compact&langs_count=16&theme=holi"/>
+    <img height="180cm" src="https://github-readme-stats.vercel.app/api?username=cesarscifoni&rank_icon=github&show_icons=true&theme=holi&include_all_commits=true&count_private=true"/>
+    <img height="180cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarscifoni&theme=holi&count_private=true&layout=compact"/>
 </div>
 
 <div style="display: inline_block"><br>
@@ -14,6 +14,9 @@
   <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+  <img align="center" alt=".NET" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg">
+  <img align="center" alt="Kotlin" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg">
+
 </div>
 
   ##
