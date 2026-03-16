@@ -1,7 +1,6 @@
 ## Hello there! My name is César Grazina Scifoni
 
-- 🌱 Learning Python and PowerBI
-- 💻 Searching a job opportunity 
+- 🌱 Learning Cloud Security 
 
 <div>
   <a href="https://github/cesarscifoni">
