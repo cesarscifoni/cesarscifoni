@@ -1,71 +1,74 @@
-# César Grazina Scifoni
+<p align="center"><img src="assets/header.svg" width="100%" alt="César Grazina Scifoni — Cloud Security Engineer | DevSecOps | AI Security"></p>
 
-**Cloud Security Engineer | AI / ML Security | CSPM**
+<p align="center"><a href="https://cesarscifoni.github.io/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/c%C3%A9sar-grazina-scifoni-a84996252">LinkedIn ↗</a> · <a href="README.pt-BR.md">Português</a></p>
 
-[![Portfolio 3D](https://img.shields.io/badge/Portfolio_3D-cesarscifoni.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cesarscifoni.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C%C3%A9sar_Scifoni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/c%C3%A9sar-grazina-scifoni-a84996252)
+<h2><code>01</code> &nbsp;About Me</h2>
 
----
+<p>I’m a cybersecurity analyst specializing in cloud security across <strong>AWS, Azure, GCP and OCI</strong>.</p>
 
-### Experiência Atual
+<p>I manage cloud security posture, identities, permissions and access keys. I also implement preventive and detective guardrails and automate security controls with Infrastructure as Code and Python.</p>
 
-**Analista Pleno de Cibersegurança (Cloud Security) @ RD Saúde** · *Nov 2026 – Presente*
+<p>My background in systems development and information security shapes how I design and test these controls. I’m also exploring how to secure large language models, MCP servers and AI agents.</p>
 
-- Arquitetura e segurança **Multicloud** em **AWS, Azure, GCP e OCI**.
-- Operação de **CSPM** e implementação de **Guardrails preventivos e detetivos**.
-- Governança técnica de **IAM** e **Guardrails de Rede** em ambientes **EKS, ECS, EC2 e S3**.
-- **Security as Code** com **Terraform** e **CloudFormation**, aderência a **CIS Benchmarks** e automações em **Python**.
-- Pesquisa e aplicação de **IA/ML Security** e **LLM / MCP Security** para agentes e workloads de IA.
+<h2><code>02</code> &nbsp;Areas of Expertise</h2>
 
----
+<ul>
+<li><strong>Cloud Security</strong> — Multicloud governance, CSPM, network security and guardrails.</li>
+<li><strong>Identity &amp; Access Management (IAM)</strong> — Identity lifecycle, permissions, access reviews, access key management and least privilege.</li>
+<li><strong>Security Engineering</strong> — Security as Code, infrastructure as code and automation.</li>
+<li><strong>DevSecOps</strong> — CI/CD security, deployment checks and secure development.</li>
+<li><strong>AI Security</strong> — LLM security, MCP security and AI agent isolation.</li>
+<li><strong>Governance &amp; Compliance</strong> — CIS Benchmarks, security policies and risk management.</li>
+</ul>
 
-### Projetos em Destaque
+<h2><code>03</code> &nbsp;Featured Projects</h2>
 
-| # | Projeto | Stack Principal | Descrição |
-| :-: | :--- | :--- | :--- |
-| 1 | **[aws-zerotrust-finance-app](https://github.com/cesarscifoni/aws-zerotrust-finance-app)** *(Flagship)* | AWS · Terraform · Docker · Tailscale · IAM · Python | Arquitetura Zero-Trust na AWS para aplicação financeira Flask endurecida: EC2 privada, Security Group 0-inbound, Tailscale HTTPS, SSM KMS, S3 VPC Endpoint, IAM Explicit Deny e controles FinOps. |
-| 2 | **[aws-secure-baseline](https://github.com/cesarscifoni/aws-secure-baseline)** | AWS · Terraform · HCL · CIS Benchmark | Baseline modular de hardening para contas AWS: CloudTrail multi-região, AWS Config (6 regras CIS), GuardDuty + SNS, Security Hub, baseline IAM/S3/EBS, Region Lockdown e Budgets. |
-| 3 | **[pipeline-security-gates](https://github.com/cesarscifoni/pipeline-security-gates)** | GitHub Actions · Terraform · Gitleaks · Checkov · Trivy | Pipeline DevSecOps CI/CD com gates de segurança Shift-Left validando IaC AWS (S3/KMS) e imagens Docker antes do deploy. |
-| 4 | **[ai-linux-vm-terminal](https://github.com/cesarscifoni/ai-linux-vm-terminal)** | Python · MCP · VirtualBox · OpenSSH · Linux | Servidor MCP standalone (zero dependências externas) para execução isolada de agentes de IA em VM Linux via VirtualBox e OpenSSH, com sessão persistente, timeouts e limites de saída. |
+<p align="center">
+<a href="https://github.com/cesarscifoni/aws-zerotrust-finance-app"><img src="assets/aws-zerotrust-finance-app-en.svg" width="398" alt="AWS Zero Trust Finance App — I deployed a finance app on AWS with private access, no inbound rules and automated backups."></a>
+<a href="https://github.com/cesarscifoni/aws-secure-baseline"><img src="assets/aws-secure-baseline-en.svg" width="398" alt="AWS Secure Baseline — I automated AWS account hardening with Terraform modules based on CIS and AWS security standards."></a>
+<a href="https://github.com/cesarscifoni/pipeline-security-gates"><img src="assets/pipeline-security-gates-en.svg" width="398" alt="CI/CD Security Gates — I tested a pipeline that blocked a deployment, then let it proceed after I corrected the configuration."></a>
+<a href="https://github.com/cesarscifoni/ai-linux-vm-terminal"><img src="assets/ai-linux-vm-terminal-en.svg" width="398" alt="AI Linux VM Terminal — I built an MCP server that runs agent commands in a Linux VM with time and output limits."></a>
+</p>
 
-> Explore também o **[Portfólio Interativo 3D](https://cesarscifoni.github.io/)** — Multicloud & AI Security (AWS, Azure, GCP, OCI, CSPM, Guardrails, DevSecOps & LLM/MCP Security).
+<h2><code>04</code> &nbsp;Tech Stack</h2>
 
----
+<p><strong>Cloud platforms</strong><br>
+<img src="assets/tool-en-0-0.svg" alt="AWS" height="30"> <img src="assets/tool-en-0-1.svg" alt="Azure" height="30"> <img src="assets/tool-en-0-2.svg" alt="GCP" height="30"> <img src="assets/tool-en-0-3.svg" alt="OCI" height="30"></p>
 
-### Certificações
+<p><strong>Infrastructure as Code</strong><br>
+<img src="assets/tool-en-1-0.svg" alt="Terraform" height="30"> <img src="assets/tool-en-1-1.svg" alt="CloudFormation" height="30"></p>
 
-- **AWS Certified AI Practitioner (AIF-C01)** — Amazon Web Services
-- **Certified LLM Security Professional (CLLMSP)** — Red Team Leaders
-- **AWS Security Fundamentals (2nd Ed.)** — Amazon Web Services
+<p><strong>Programming</strong><br>
+<img src="assets/tool-en-2-0.svg" alt="Python" height="30"> <img src="assets/tool-en-2-1.svg" alt="Bash" height="30"> <img src="assets/tool-en-2-2.svg" alt="SQL" height="30"></p>
 
----
+<p><strong>DevSecOps</strong><br>
+<img src="assets/tool-en-3-0.svg" alt="GitHub Actions" height="30"> <img src="assets/tool-en-3-1.svg" alt="Checkov" height="30"> <img src="assets/tool-en-3-2.svg" alt="Trivy" height="30"> <img src="assets/tool-en-3-3.svg" alt="Gitleaks" height="30"></p>
 
-### Formação Acadêmica
+<p><strong>Containers &amp; systems</strong><br>
+<img src="assets/tool-en-4-0.svg" alt="Docker" height="30"> <img src="assets/tool-en-4-1.svg" alt="Kubernetes" height="30"> <img src="assets/tool-en-4-2.svg" alt="Linux" height="30"></p>
 
-- **CST em Segurança da Informação** — FATEC São Caetano do Sul *(2025–2026 • Concluído)*
-- **CST em Análise e Desenvolvimento de Sistemas** — FATEC São Caetano do Sul *(2022–2024 • Concluído)*
-- **Técnico em Mecatrônica** — ETEC Jorge Street *(2019–2021)*
+<p><strong>AI &amp; security</strong><br>
+<img src="assets/tool-en-5-0.svg" alt="MCP" height="30"> <img src="assets/tool-en-5-1.svg" alt="LLMs" height="30"> <img src="assets/tool-en-5-2.svg" alt="AI agents" height="30"></p>
 
----
+<p><strong>Standards &amp; references</strong><br>
+<img src="assets/tool-en-6-0.svg" alt="CIS Benchmarks" height="30"> <img src="assets/tool-en-6-1.svg" alt="ISO 27001" height="30"> <img src="assets/tool-en-6-2.svg" alt="OWASP" height="30"></p>
 
-### Stack & Ferramentas
+<h2><code>05</code> &nbsp;Certifications</h2>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![OCI](https://img.shields.io/badge/OCI-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+<ul>
+<li><strong>AWS Certified AI Practitioner (AIF-C01)</strong> — Amazon Web Services</li>
+<li><strong>Certified LLM Security Professional (CLLMSP)</strong> — Red Team Leaders</li>
+</ul>
 
----
+<p><strong>Additional training</strong> — AWS Security Fundamentals (2nd Edition) · Amazon Web Services</p>
 
-### GitHub Stats
+<h2><code>06</code> &nbsp;Education</h2>
 
-![César's GitHub stats](https://github-readme-stats.vercel.app/api?username=cesarscifoni&show_icons=true&rank_icon=github&theme=tokyonight&include_all_commits=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cesarscifoni&layout=compact&theme=tokyonight&hide_border=true)
+<ul>
+<li><strong>Technology Degree in Information Security</strong> — FATEC São Caetano do Sul · 2025–2026</li>
+<li><strong>Technology Degree in Systems Analysis and Development</strong> — FATEC São Caetano do Sul · 2022–2024</li>
+<li><strong>Technical Diploma in Mechatronics</strong> — ETEC Jorge Street · 2019–2021</li>
+</ul>
+
+<hr>
+<p align="center"><code>[CGS.sec]</code> · <a href="https://cesarscifoni.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/c%C3%A9sar-grazina-scifoni-a84996252">LinkedIn</a></p>
